@@ -1,5 +1,31 @@
 # CRM Lifecycle ETL: Candidate Instructions
 
+# Solution
+
+This folder contains a completed CRM Lifecycle ETL implementation.
+
+## Setup and run
+
+Python 3.9+ and the standard library are sufficient. No package installation is required.
+
+```bash
+cd crm_lifecycle_etl
+python src/pipeline.py --raw-dir data/raw --database data/crm.db --output-dir output --today 2026-11-16
+python -m unittest discover -s tests -v
+```
+
+The run prints row counts for extraction, cleaning, rejection and routing. It creates `data/crm.db`, one CSV queue per team in `output/`, and `output/rejects.csv`. Re-running replaces current fact and route tables, while primary keys prevent duplicate child or lead rows.
+
+## Deliverables
+
+- Lifecycle design: `docs/lifecycle_design.md`
+- Assumptions and operations: `docs/decisions.md`
+- Pipeline: `src/pipeline.py`
+- Tests: `tests/test_pipeline.py`
+- Analytics: `sql/analytics.sql`
+- Warehouse output: `data/crm.db`
+- Work queues and rejects: `output/`
+
 This folder contains everything you need for the **CRM Lifecycle ETL** assignment. You will build an ETL pipeline that cleans CRM data, works out where each lead is in the customer lifecycle, and routes it to the right team (Inside Sales, Enterprise Sales, Onboarding, Service, Renewals, Win-back and more).
 
 ## Welcome

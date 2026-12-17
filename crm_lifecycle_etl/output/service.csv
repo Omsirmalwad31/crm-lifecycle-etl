@@ -1,0 +1,18 @@
+lead_id,lead_score,lifecycle_stage,team,priority,reason,routing_date
+L0005,28,Service,Service,P2,Open support ticket,2026-11-16
+L0037,17,Service,Service,P1,Open escalated or high-severity support ticket,2026-11-16
+L0092,25,Service,Service,P2,Open support ticket,2026-11-16
+L0103,23,Service,Service,P2,Open support ticket,2026-11-16
+L0118,23,Service,Service,P1,Open escalated or high-severity support ticket,2026-11-16
+L0123,15,Service,Service,P1,Open escalated or high-severity support ticket,2026-11-16
+L0133,15,Service,Service,P1,Open escalated or high-severity support ticket,2026-11-16
+L0138,25,Service,Service,P2,Open support ticket,2026-11-16
+L0139,18,Service,Service,P1,Open escalated or high-severity support ticket,2026-11-16
+L0175,18,Service,Service,P1,Open escalated or high-severity support ticket,2026-11-16
+L0181,5,Service,Service,P2,Open support ticket,2026-11-16
+L0187,12,Service,Service,P2,Open support ticket,2026-11-16
+L0196,4,Service,Service,P2,Open support ticket,2026-11-16
+L0218,28,Service,Service,P2,Open support ticket,2026-11-16
+L0224,28,Service,Service,P2,Open support ticket,2026-11-16
+L0228,5,Service,Service,P1,Open escalated or high-severity support ticket,2026-11-16
+L0234,2,Service,Service,P2,Open support ticket,2026-11-16

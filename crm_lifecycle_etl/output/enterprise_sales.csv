@@ -1,0 +1,12 @@
+lead_id,lead_score,lifecycle_stage,team,priority,reason,routing_date
+L0018,65,Opportunity,Enterprise Sales,P2,Enterprise opportunity,2026-11-16
+L0040,69,Opportunity,Enterprise Sales,P2,Enterprise opportunity,2026-11-16
+L0078,57,SQL,Enterprise Sales,P2,Lead score is 57 or lead status is qualified/converted,2026-11-16
+L0094,71,SQL,Enterprise Sales,P2,Lead score is 71 or lead status is qualified/converted,2026-11-16
+L0104,71,Opportunity,Enterprise Sales,P2,Enterprise opportunity,2026-11-16
+L0109,51,SQL,Enterprise Sales,P2,Lead score is 51 or lead status is qualified/converted,2026-11-16
+L0153,61,SQL,Enterprise Sales,P2,Lead score is 61 or lead status is qualified/converted,2026-11-16
+L0178,69,SQL,Enterprise Sales,P2,Lead score is 69 or lead status is qualified/converted,2026-11-16
+L0197,65,Opportunity,Enterprise Sales,P2,Enterprise opportunity,2026-11-16
+L0217,67,Opportunity,Enterprise Sales,P2,Enterprise opportunity,2026-11-16
+L0226,49,Opportunity,Enterprise Sales,P2,Enterprise opportunity,2026-11-16

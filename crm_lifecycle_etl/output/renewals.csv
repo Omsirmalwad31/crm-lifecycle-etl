@@ -1,0 +1,9 @@
+lead_id,lead_score,lifecycle_stage,team,priority,reason,routing_date
+L0019,10,Renewal,Renewals,P1,Contract renews within 90 days on 2026-12-25,2026-11-16
+L0021,16,Renewal,Renewals,P1,Contract renews within 90 days on 2027-01-04,2026-11-16
+L0031,33,Renewal,Renewals,P1,Contract renews within 90 days on 2027-01-03,2026-11-16
+L0066,24,Renewal,Renewals,P1,Contract renews within 90 days on 2026-11-22,2026-11-16
+L0093,45,Renewal,Renewals,P1,Contract renews within 90 days on 2026-11-23,2026-11-16
+L0121,15,Renewal,Renewals,P1,Contract renews within 90 days on 2026-11-23,2026-11-16
+L0174,23,Renewal,Renewals,P1,Contract renews within 90 days on 2026-11-27,2026-11-16
+L0212,28,Renewal,Renewals,P1,Contract renews within 90 days on 2026-12-26,2026-11-16

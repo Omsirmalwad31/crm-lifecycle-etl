@@ -1,0 +1,25 @@
+lead_id,lead_score,lifecycle_stage,team,priority,reason,routing_date
+L0001,19,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-10-30,2026-11-16
+L0006,18,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-04-05,2026-11-16
+L0015,30,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-10-27,2026-11-16
+L0022,12,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-05-16,2026-11-16
+L0030,14,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-11-09,2026-11-16
+L0032,10,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-04-10,2026-11-16
+L0038,37,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-10-28,2026-11-16
+L0041,2,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-09-07,2026-11-16
+L0049,20,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-10-25,2026-11-16
+L0055,15,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-11-01,2026-11-16
+L0056,42,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-11-10,2026-11-16
+L0058,20,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-07-06,2026-11-16
+L0062,15,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-10-30,2026-11-16
+L0064,37,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-05-29,2026-11-16
+L0075,35,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-11-03,2026-11-16
+L0102,2,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-04-10,2026-11-16
+L0106,29,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-10-28,2026-11-16
+L0119,5,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-11-07,2026-11-16
+L0148,22,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-03-06,2026-11-16
+L0152,25,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-11-07,2026-11-16
+L0162,22,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-11-11,2026-11-16
+L0168,20,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-02-18,2026-11-16
+L0182,34,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-07-16,2026-11-16
+L0240,4,Customer - Active,Account Management,P3,Active customer; contract ends on 2027-11-12,2026-11-16

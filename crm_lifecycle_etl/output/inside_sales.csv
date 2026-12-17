@@ -1,0 +1,39 @@
+lead_id,lead_score,lifecycle_stage,team,priority,reason,routing_date
+L0009,67,SQL,Inside Sales,P2,Lead score is 67 or lead status is qualified/converted,2026-11-16
+L0012,51,SQL,Inside Sales,P2,Lead score is 51 or lead status is qualified/converted,2026-11-16
+L0016,57,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0033,51,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0036,71,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0063,71,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0081,61,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0083,65,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0088,67,SQL,Inside Sales,P2,Lead score is 67 or lead status is qualified/converted,2026-11-16
+L0098,65,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0108,61,SQL,Inside Sales,P2,Lead score is 61 or lead status is qualified/converted,2026-11-16
+L0113,67,SQL,Inside Sales,P2,Lead score is 67 or lead status is qualified/converted,2026-11-16
+L0122,55,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0124,55,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0136,67,SQL,Inside Sales,P2,Lead score is 67 or lead status is qualified/converted,2026-11-16
+L0141,59,SQL,Inside Sales,P2,Lead score is 59 or lead status is qualified/converted,2026-11-16
+L0142,47,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0145,47,SQL,Inside Sales,P2,Lead score is 47 or lead status is qualified/converted,2026-11-16
+L0147,65,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0154,59,SQL,Inside Sales,P2,Lead score is 59 or lead status is qualified/converted,2026-11-16
+L0158,67,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0172,49,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0173,69,SQL,Inside Sales,P2,Lead score is 69 or lead status is qualified/converted,2026-11-16
+L0179,71,SQL,Inside Sales,P2,Lead score is 71 or lead status is qualified/converted,2026-11-16
+L0180,65,SQL,Inside Sales,P2,Lead score is 65 or lead status is qualified/converted,2026-11-16
+L0185,71,SQL,Inside Sales,P2,Lead score is 71 or lead status is qualified/converted,2026-11-16
+L0190,55,SQL,Inside Sales,P2,Lead score is 55 or lead status is qualified/converted,2026-11-16
+L0191,51,SQL,Inside Sales,P2,Lead score is 51 or lead status is qualified/converted,2026-11-16
+L0195,55,SQL,Inside Sales,P2,Lead score is 55 or lead status is qualified/converted,2026-11-16
+L0205,69,SQL,Inside Sales,P2,Lead score is 69 or lead status is qualified/converted,2026-11-16
+L0207,47,SQL,Inside Sales,P2,Lead score is 47 or lead status is qualified/converted,2026-11-16
+L0213,51,SQL,Inside Sales,P2,Lead score is 51 or lead status is qualified/converted,2026-11-16
+L0214,59,SQL,Inside Sales,P2,Lead score is 59 or lead status is qualified/converted,2026-11-16
+L0222,47,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0223,61,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0227,47,SQL,Inside Sales,P2,Lead score is 47 or lead status is qualified/converted,2026-11-16
+L0233,71,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
+L0239,61,Opportunity,Inside Sales,P2,Open sales opportunity,2026-11-16
